@@ -1,3 +1,9 @@
 [gd_scene format=3 uid="uid://cu6ixirr71wyk"]
 
+[ext_resource type="PackedScene" uid="uid://0ksfp5w0ttol" path="res://scene/raquette.tscn" id="1_ydjo3"]
+
 [node name="Scene_game" type="Node2D" unique_id=756899594]
+
+[node name="Raqu" parent="." unique_id=226633601 instance=ExtResource("1_ydjo3")]
+position = Vector2(568.00006, 448.00003)
+scale = Vector2(0.32681218, 0.3964945)

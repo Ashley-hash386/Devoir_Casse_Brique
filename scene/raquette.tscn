@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://0ksfp5w0ttol"]
+
+[ext_resource type="Texture2D" uid="uid://bbvo1tquu00sk" path="res://asset/New Piskel (3).png" id="1_0u0ql"]
+[ext_resource type="Script" uid="uid://d2aufl8o410wj" path="res://script/raquette_Move.gd" id="1_alpwj"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_s6f1g"]
+size = Vector2(5.7159095, 3.6982186)
+
+[node name="Raqu" type="CharacterBody2D" unique_id=226633601]
+script = ExtResource("1_alpwj")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1969411629]
+position = Vector2(4, 110)
+rotation = -0.000832991
+scale = Vector2(81.35188, 30.555248)
+shape = SubResource("RectangleShape2D_s6f1g")
+
+[node name="raquette" type="Sprite2D" parent="." unique_id=136286767]
+texture = ExtResource("1_0u0ql")
