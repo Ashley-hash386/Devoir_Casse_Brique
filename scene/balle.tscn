@@ -4,18 +4,19 @@
 [ext_resource type="Texture2D" uid="uid://dux5ftelejj56" path="res://asset/New Piskel (2).png" id="1_yq4p7"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_s6f1g"]
-radius = 34.0147
+radius = 24.0
 
 [node name="balle" type="Node2D" unique_id=993218164]
 
 [node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=109072112]
+position = Vector2(-2, -1)
 script = ExtResource("1_j57hq")
 
 [node name="Sprite2D" type="Sprite2D" parent="CharacterBody2D" unique_id=915705885]
-position = Vector2(-2.842171e-14, -9)
-scale = Vector2(0.18554688, 0.15625)
+position = Vector2(-0.25000095, 9)
+scale = Vector2(0.12402343, 0.1171875)
 texture = ExtResource("1_yq4p7")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=839643578]
-position = Vector2(2, -22)
+position = Vector2(0.5, 0)
 shape = SubResource("CircleShape2D_s6f1g")
