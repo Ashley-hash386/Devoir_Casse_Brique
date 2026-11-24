@@ -10,8 +10,7 @@
 position = Vector2(568.00006, 448.00003)
 scale = Vector2(0.32681218, 0.3964945)
 
-[node name="balle" parent="Raqu" unique_id=993218164 instance=ExtResource("2_nt5y8")]
-position = Vector2(-6.119873, -45.397903)
-scale = Vector2(3.0598617, 2.522103)
+[node name="balle" parent="." unique_id=993218164 instance=ExtResource("2_nt5y8")]
+position = Vector2(566, 430)
 
 [node name="limite" parent="." unique_id=509971086 instance=ExtResource("3_0324q")]

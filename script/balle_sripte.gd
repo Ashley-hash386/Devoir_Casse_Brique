@@ -1,14 +1,17 @@
 class_name balle
 
 extends CharacterBody2D
-@export var speed : float = 300
+@export var speed : float = 600
 var direction:  Vector2
 
 func _ready() -> void:
+	direction = _get_random_direction()
 	pass
 	
 func _physics_process(delta: float) -> void:
 	var collision = move_and_collide(direction * speed * delta)
+	if collision:
+		direction = direction.bounce(collision.get_normal())
 	pass
 
 func _get_random_direction() -> Vector2:
