@@ -1,5 +1,6 @@
 extends CharacterBody2D
 @export var speed: float = 300
+@export var balle_scene : PackedScene
 
 
 
@@ -18,6 +19,7 @@ func _input(event: InputEvent) -> void:
 			velocity.x = -speed
 		else : velocity.x = 0
 		
+	
 
 		
 		
