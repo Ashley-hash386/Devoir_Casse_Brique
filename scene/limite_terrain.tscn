@@ -14,6 +14,7 @@ size = Vector2(1159, 74)
 [node name="limite" type="Node2D" unique_id=509971086]
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1147386856]
+position = Vector2(-28, 5)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1256097157]
 position = Vector2(0, 311.99997)
@@ -21,7 +22,7 @@ scale = Vector2(2.8400002, 13.080001)
 shape = SubResource("RectangleShape2D_kvad8")
 
 [node name="StaticBody2D2" type="StaticBody2D" parent="." unique_id=850184197]
-position = Vector2(1138, 11)
+position = Vector2(1168, 11)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D2" unique_id=448492478]
 position = Vector2(3.000122, 313)
@@ -29,13 +30,14 @@ scale = Vector2(1, 3.7600007)
 shape = SubResource("RectangleShape2D_xhsfa")
 
 [node name="StaticBody2D3" type="StaticBody2D" parent="." unique_id=829901970]
+position = Vector2(0, -35)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D3" unique_id=313744122]
 position = Vector2(570, 1)
 shape = SubResource("RectangleShape2D_o22a8")
 
 [node name="StaticBody2D4" type="StaticBody2D" parent="." unique_id=995512281]
-position = Vector2(539, 714)
+position = Vector2(539, 769)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D4" unique_id=298069445]
 scale = Vector2(78.91999, 11.999999)

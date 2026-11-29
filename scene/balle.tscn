@@ -8,15 +8,19 @@ radius = 24.0
 
 [node name="balle" type="Node2D" unique_id=993218164]
 
-[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=109072112]
-position = Vector2(-2, -1)
+[node name="charactere2D" type="CharacterBody2D" parent="." unique_id=2062714896]
+scale = Vector2(0.9, 0.9)
+motion_mode = 1
+safe_margin = 0.001
 script = ExtResource("1_j57hq")
 
-[node name="Sprite2D" type="Sprite2D" parent="CharacterBody2D" unique_id=915705885]
+[node name="Sprite2D" type="Sprite2D" parent="charactere2D" unique_id=915705885]
 position = Vector2(-0.25000095, 9)
 scale = Vector2(0.12402343, 0.1171875)
 texture = ExtResource("1_yq4p7")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=839643578]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="charactere2D" unique_id=839643578]
 position = Vector2(0.5, 0)
 shape = SubResource("CircleShape2D_s6f1g")
+
+[connection signal="mouse_entered" from="charactere2D" to="charactere2D" method="_on_mouse_entered"]

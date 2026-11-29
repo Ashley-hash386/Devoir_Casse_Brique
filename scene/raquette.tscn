@@ -7,13 +7,20 @@
 size = Vector2(5.7159095, 3.6982186)
 
 [node name="Raqu" type="CharacterBody2D" unique_id=226633601]
+motion_mode = 1
 script = ExtResource("1_alpwj")
+
+[node name="raquette" type="Sprite2D" parent="." unique_id=136286767]
+position = Vector2(0, -2)
+texture = ExtResource("1_0u0ql")
+
+[node name="Marker2D" type="Marker2D" parent="raquette" unique_id=103093979]
+position = Vector2(0, -2)
+scale = Vector2(-9.254197, 6.771396)
+gizmo_extents = 6.6
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1969411629]
 position = Vector2(4, 110)
-rotation = -0.000832991
+rotation = -0.00083299103
 scale = Vector2(81.35188, 30.555248)
 shape = SubResource("RectangleShape2D_s6f1g")
-
-[node name="raquette" type="Sprite2D" parent="." unique_id=136286767]
-texture = ExtResource("1_0u0ql")

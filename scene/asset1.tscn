@@ -1,16 +1,18 @@
 [gd_scene format=3 uid="uid://cu6ixirr71wyk"]
 
+[ext_resource type="Script" uid="uid://dpx2v6wqk3y5k" path="res://script/level.gd" id="1_borac"]
 [ext_resource type="PackedScene" uid="uid://0ksfp5w0ttol" path="res://scene/raquette.tscn" id="1_ydjo3"]
 [ext_resource type="PackedScene" uid="uid://cbn86k6th64i8" path="res://scene/balle.tscn" id="2_nt5y8"]
 [ext_resource type="PackedScene" uid="uid://ci3xwr0vdq6xh" path="res://scene/limite_terrain.tscn" id="3_0324q"]
 
 [node name="Scene_game" type="Node2D" unique_id=756899594]
+script = ExtResource("1_borac")
 
 [node name="Raqu" parent="." unique_id=226633601 instance=ExtResource("1_ydjo3")]
-position = Vector2(568.00006, 448.00003)
+position = Vector2(568, 495)
 scale = Vector2(0.32681218, 0.3964945)
 
 [node name="balle" parent="." unique_id=993218164 instance=ExtResource("2_nt5y8")]
-position = Vector2(566, 430)
+position = Vector2(569, 483)
 
 [node name="limite" parent="." unique_id=509971086 instance=ExtResource("3_0324q")]
