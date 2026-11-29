@@ -1,7 +1,7 @@
 extends Node2D
 @export var brique_scene = preload("res://scene/brique.tscn")
 
-var columns = 5
+var columns = 1
 var rows = 11
 var margin = 50
 
