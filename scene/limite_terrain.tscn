@@ -40,6 +40,8 @@ shape = SubResource("RectangleShape2D_o22a8")
 
 [node name="StaticBody2D4" type="StaticBody2D" parent="." unique_id=995512281]
 position = Vector2(539, 769)
+collision_layer = 2
+collision_mask = 0
 script = ExtResource("1_47rxw")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D4" unique_id=298069445]
