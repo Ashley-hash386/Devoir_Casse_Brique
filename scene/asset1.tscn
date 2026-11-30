@@ -16,3 +16,4 @@ scale = Vector2(0.32681218, 0.3964945)
 position = Vector2(569, 483)
 
 [node name="limite" parent="." unique_id=509971086 instance=ExtResource("3_0324q")]
+texture_filter = 2
