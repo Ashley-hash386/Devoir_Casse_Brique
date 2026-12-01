@@ -1,7 +1,5 @@
 [gd_scene format=3 uid="uid://ci3xwr0vdq6xh"]
 
-[ext_resource type="Script" uid="uid://76ikqxhi0xyx" path="res://scene/DeadZone.gd" id="1_47rxw"]
-
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_kvad8"]
 size = Vector2(20, 52.75229)
 
@@ -10,8 +8,6 @@ size = Vector2(49.500122, 186.32974)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_o22a8"]
 size = Vector2(1159, 74)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_s6f1g"]
 
 [node name="limite" type="Node2D" unique_id=509971086]
 
@@ -37,14 +33,3 @@ position = Vector2(0, -35)
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D3" unique_id=313744122]
 position = Vector2(570, 1)
 shape = SubResource("RectangleShape2D_o22a8")
-
-[node name="StaticBody2D4" type="StaticBody2D" parent="." unique_id=995512281]
-position = Vector2(539, 769)
-collision_layer = 2
-collision_mask = 0
-script = ExtResource("1_47rxw")
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D4" unique_id=298069445]
-position = Vector2(0, 9)
-scale = Vector2(78.91999, 11.999999)
-shape = SubResource("RectangleShape2D_s6f1g")

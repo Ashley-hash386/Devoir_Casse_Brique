@@ -2,6 +2,7 @@ extends StaticBody2D
 class_name brique
 
 func durability():
+	GameManager.addPoints(100)
 	if $Sprite2D.visible:
 		$CollisionShape2D.disabled = false
 	else :

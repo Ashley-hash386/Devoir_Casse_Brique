@@ -4,6 +4,8 @@
 [ext_resource type="PackedScene" uid="uid://0ksfp5w0ttol" path="res://scene/raquette.tscn" id="1_ydjo3"]
 [ext_resource type="PackedScene" uid="uid://cbn86k6th64i8" path="res://scene/balle.tscn" id="2_nt5y8"]
 [ext_resource type="PackedScene" uid="uid://ci3xwr0vdq6xh" path="res://scene/limite_terrain.tscn" id="3_0324q"]
+[ext_resource type="PackedScene" uid="uid://tamii2k6ybqm" path="res://script/game_manager.tscn" id="5_borac"]
+[ext_resource type="PackedScene" uid="uid://ccfux82llva77" path="res://script/dead_zone.tscn" id="6_qcgwj"]
 
 [node name="Scene_game" type="Node2D" unique_id=756899594]
 script = ExtResource("1_borac")
@@ -17,3 +19,7 @@ position = Vector2(569, 483)
 
 [node name="limite" parent="." unique_id=509971086 instance=ExtResource("3_0324q")]
 texture_filter = 2
+
+[node name="GameManager" parent="." unique_id=683427868 instance=ExtResource("5_borac")]
+
+[node name="DeadZone" parent="." unique_id=1369583606 instance=ExtResource("6_qcgwj")]

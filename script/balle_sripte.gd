@@ -26,7 +26,12 @@ func _get_random_direction() -> Vector2:
 func _input(event: InputEvent) -> void:
 	if event.is_action_pressed("ball"):
 		direction = _get_random_direction()
-	
+		
+func respawn():
+	self.global_position = $raquette/Marker2D.global_position
 	pass
-	
+
+func _on_body_entrered(body):
+	if body.name == "balle":
+		body.respawn()
 		
