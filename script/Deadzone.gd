@@ -4,7 +4,9 @@ extends Area2D
 
 func _on_body_entered(body):
 	if body.name == "balle":
-		var balle_instance = balle_scene.instantiation
+		var balle_instance = balle_scene.instantiation()
+		balle_instance.global_position = $raquette/respawn.global_position
+		
 		body.respawn()
 		print("again")
 	

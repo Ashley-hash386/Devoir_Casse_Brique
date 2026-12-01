@@ -23,3 +23,4 @@ texture_filter = 2
 [node name="GameManager" parent="." unique_id=683427868 instance=ExtResource("5_borac")]
 
 [node name="DeadZone" parent="." unique_id=1369583606 instance=ExtResource("6_qcgwj")]
+position = Vector2(-21, -65)

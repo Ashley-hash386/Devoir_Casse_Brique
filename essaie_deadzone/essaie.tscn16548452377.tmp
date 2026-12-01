@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://dhl47o8wgwfl7"]
+
+[ext_resource type="PackedScene" uid="uid://bjyf4asbm31h0" path="res://essaie_deadzone/balle.tscn" id="1_lsmam"]
+[ext_resource type="PackedScene" uid="uid://ceqkb26criact" path="res://essaie_deadzone/essaie_deadzone.tscn" id="2_xiqwn"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kvad8"]
+size = Vector2(1176, 20)
+
+[node name="essaie" type="Node2D" unique_id=1757760709]
+
+[node name="top" type="StaticBody2D" parent="." unique_id=944967929]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="top" unique_id=368734179]
+position = Vector2(578, 0)
+shape = SubResource("RectangleShape2D_kvad8")
+
+[node name="right" type="StaticBody2D" parent="." unique_id=1527936984]
+position = Vector2(-4, 2)
+rotation = 1.5635506
+scale = Vector2(0.5940834, 1.0000888)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="right" unique_id=292145728]
+position = Vector2(578, 0)
+shape = SubResource("RectangleShape2D_kvad8")
+
+[node name="left" type="StaticBody2D" parent="." unique_id=1957551779]
+position = Vector2(1160.0001, -5.9999986)
+rotation = 1.5742139
+scale = Vector2(0.64910847, 1.2455019)
+skew = -0.0069004297
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="left" unique_id=1225028610]
+position = Vector2(578, 0)
+shape = SubResource("RectangleShape2D_kvad8")
+
+[node name="balle_essaie" parent="." unique_id=1349417578 instance=ExtResource("1_lsmam")]
+position = Vector2(538, 528)
+
+[node name="deadZone" parent="balle_essaie" unique_id=1747982384 instance=ExtResource("2_xiqwn")]
+position = Vector2(22, 249)

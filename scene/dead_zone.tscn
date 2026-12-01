@@ -2,8 +2,8 @@
 
 [ext_resource type="Script" uid="uid://hu3ss142jo5" path="res://script/Deadzone.gd" id="1_gg1jk"]
 
-[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_qcgwj"]
-distance = 14.0
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qcgwj"]
+size = Vector2(186.96848, 45.019684)
 
 [node name="DeadZone" type="Node2D" unique_id=1369583606]
 
@@ -11,8 +11,8 @@ distance = 14.0
 script = ExtResource("1_gg1jk")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1423923789]
-position = Vector2(588, 779)
+position = Vector2(579, 720)
 scale = Vector2(6.1828604, 3.2838674)
-shape = SubResource("WorldBoundaryShape2D_qcgwj")
+shape = SubResource("RectangleShape2D_qcgwj")
 
 [connection signal="body_entered" from="Area2D" to="Area2D" method="_on_body_entered"]

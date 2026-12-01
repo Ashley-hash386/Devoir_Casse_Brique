@@ -28,6 +28,7 @@ window/stretch/aspect="expand"
 
 folder_colors={
 "res://asset/": "purple",
+"res://essaie_deadzone/": "yellow",
 "res://scene/": "orange",
 "res://script/": "red"
 }
