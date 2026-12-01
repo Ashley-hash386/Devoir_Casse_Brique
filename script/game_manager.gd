@@ -8,5 +8,4 @@ func _ready():
 
 func add_Points(points):
 	score += 100
-	point.text = str("score :")
 	pass

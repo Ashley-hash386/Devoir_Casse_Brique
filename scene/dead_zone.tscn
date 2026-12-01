@@ -8,6 +8,7 @@ size = Vector2(186.96848, 45.019684)
 [node name="DeadZone" type="Node2D" unique_id=1369583606]
 
 [node name="Area2D" type="Area2D" parent="." unique_id=48468243]
+collision_layer = 6
 script = ExtResource("1_gg1jk")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1423923789]
