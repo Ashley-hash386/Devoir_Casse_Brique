@@ -14,7 +14,7 @@ script = ExtResource("1_alpwj")
 position = Vector2(0, -2)
 texture = ExtResource("1_0u0ql")
 
-[node name="Marker2D" type="Marker2D" parent="raquette" unique_id=103093979]
+[node name="respawn" type="Marker2D" parent="raquette" unique_id=103093979]
 position = Vector2(0, -2)
 scale = Vector2(-9.254197, 6.771396)
 gizmo_extents = 6.6

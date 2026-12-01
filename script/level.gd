@@ -5,8 +5,6 @@ var columns = 3
 var rows = 11
 var margin = 50
 
-
-
 func _ready() -> void:
 	scenegame()
 	

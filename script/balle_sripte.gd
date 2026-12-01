@@ -1,14 +1,14 @@
 class_name balle
 extends CharacterBody2D
-
 @export var speed : float = 600
 var direction:  Vector2
 
 
-func _ready() -> void:
-	
+func respawn():
+	self.global_position = $raquette/respawn.global_position
 	pass
-	
+		
+		
 func _physics_process(delta: float) -> void:
 	var collision = move_and_collide(direction * speed * delta)
 	if collision:
@@ -27,11 +27,4 @@ func _input(event: InputEvent) -> void:
 	if event.is_action_pressed("ball"):
 		direction = _get_random_direction()
 		
-func respawn():
-	self.global_position = $raquette/Marker2D.global_position
-	pass
-
-func _on_body_entrered(body):
-	if body.name == "balle":
-		body.respawn()
 		
